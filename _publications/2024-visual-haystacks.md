@@ -18,5 +18,7 @@ authors: [
 arxiv: https://arxiv.org/abs/2407.13766
 page: https://visual-haystacks.github.io/
 code: https://github.com/visual-haystacks/vhs_benchmark
+huggingface: https://huggingface.co/collections/tsunghanwu/visual-haystacks
+huggingface_label: model/dataset
 ---
 
