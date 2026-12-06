@@ -1,6 +1,6 @@
 ---
 selected: true
-topic: "Visual Reasoning"
+topic: "Trustworthy Embodied Perception"
 title: "Visual Haystacks: A Vision-Centric Needle-In-A-Haystack Benchmark"
 collection: publications
 permalink: /publication/2024-visual-haystacks

@@ -1,5 +1,5 @@
 ---
-selected: true
+selected: false
 topic: "Low-Cost Perception"
 title: "MonoDTR: Monocular 3D Object Detection with Depth-Aware Transformer"
 collection: publications

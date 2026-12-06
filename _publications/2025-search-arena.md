@@ -1,6 +1,6 @@
 ---
 selected: true
-topic: "Human-Centered AI"
+topic: "Human-Centric AI"
 title: "Search Arena: Analyzing Search-Augmented LLMs"
 collection: publications
 permalink: /publication/2025-search-arena

@@ -1,6 +1,6 @@
 ---
 selected: true
-topic: "Visual Reasoning"
+topic: "Trustworthy Embodied Perception"
 title: "See, Say, and Segment: Teaching LMMs to Overcome False Premises"
 collection: publications
 permalink: /publication/2023-sesame

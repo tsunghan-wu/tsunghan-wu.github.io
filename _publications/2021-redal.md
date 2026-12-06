@@ -1,6 +1,6 @@
 ---
 selected: true
-topic: "Low-Cost Perception"
+topic: "Active Learning and Domain Adaptation"
 title: "ReDAL: Region-based and Diversity-aware Active Learning for Point Cloud Semantic Segmentation"
 collection: publications
 permalink: /publication/2021-redal

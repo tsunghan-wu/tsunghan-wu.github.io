@@ -1,12 +1,11 @@
 ---
 selected: true
-topic: "Human-Centered AI"
+topic: "Human-Centric AI"
 title: "Are Large Reasoning Models Interruptible?"
 collection: publications
 permalink: /publication/2025-interrupt
 date: 2025-10-13
 venue: ICML 2026
-highlight: New!
 authors: [
 	<strong>Tsung-Han Wu*</strong>,
 	Mihran Miroyan*,

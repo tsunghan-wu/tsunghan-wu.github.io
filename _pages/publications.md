@@ -5,14 +5,14 @@ permalink: /publications/
 author_profile: true
 ---
 
-My current research focuses on **Visual Reasoning** and **Human-Centered AI**, aiming to make human–AI interaction more natural, adaptive, and trustworthy. Before joining the PhD program at UC Berkeley, my research was dedicated to **Low-Cost Perception**, developing cost-effective visual autonomous systems for the changing world.
+My research interests focus on **trustworthy AI agents** and **embodied perception systems**.
 
 Please also see my <a href="https://scholar.google.com.tw/citations?user=ykuVSuEAAAAJ">Google Scholar</a> for the complete publication list.
 
 {% include base_path %}
 
-{% assign topics = "Visual Reasoning,Human-Centered AI,Low-Cost Perception" | split: "," %}
-{% assign intros = "Developing grounded visual reasoning through verification and correction in vision-language and diffusion models.,Advancing human--AI interaction under real-world dynamics with a focus on human interruption and preference analyses.,Reducing perception cost with limited labels (active learning), domain adaptation, and cheap sensors." | split: "," %}
+{% assign topics = "Trustworthy Embodied Perception,Text and Visual Generation,Active Learning and Domain Adaptation,Human-Centric AI" | split: "," %}
+{% assign intros = "Developing visually grounded models that perceive, reason, and plan reliably.|Text and visual generation that enhance each other.|Efficient learning with selective supervision across domains.|Analyzing model behavior with respect to human input dynamics and preferences." | split: "|" %}
 
 {% for topic in topics %}
   {% assign index = forloop.index0 %}

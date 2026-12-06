@@ -1,2 +1,6 @@
 _site/
 *.DS_Store
+
+# Local private blog source and generated caches
+tmp_blog.txt
+.sass-cache/
