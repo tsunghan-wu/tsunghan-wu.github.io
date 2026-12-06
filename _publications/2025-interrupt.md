@@ -17,5 +17,7 @@ authors: [
 arxiv: https://arxiv.org/abs/2510.11713
 page: https://dynamic-lm.github.io/
 code: https://github.com/dynamic-lm/interrupt-lrm/
+huggingface: https://huggingface.co/datasets/dynamic-lm/update-interrupt-benchmark
+huggingface_label: dataset
 ---
 

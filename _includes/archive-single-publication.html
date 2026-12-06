@@ -42,6 +42,9 @@
     {% if post.code %}
     <i class="fab fa-github"></i> <a href="{{ post.code }}" target="_blank" rel="noopener noreferrer">code</a>&nbsp;&nbsp;
     {% endif %}
+    {% if post.huggingface %}
+    <span aria-hidden="true">🤗</span> <a href="{{ post.huggingface }}" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face {{ post.huggingface_label | default: 'resources' }}">{{ post.huggingface_label | default: 'huggingface' }}</a>&nbsp;&nbsp;
+    {% endif %}
     {% if post.video %}
     <i class="fab fa-youtube"></i> <a href="{{ post.video }}" target="_blank" rel="noopener noreferrer">video</a>&nbsp;&nbsp;
     {% endif %}

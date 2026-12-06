@@ -17,4 +17,6 @@ authors: [
     David M. Chan
 ]
 arxiv: https://arxiv.org/abs/2608.28958
+huggingface: https://huggingface.co/datasets/tsunghanwu/cova
+huggingface_label: dataset
 ---

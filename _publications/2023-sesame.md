@@ -13,5 +13,7 @@ authors: [
 	Giscard Biamby*, David M. Chan, Lisa Dunlap, Ritwik Gupta, Xudong Wang, Joseph E Gonzalez, Trevor Darrell
 ]
 page: https://see-say-segment.github.io
+huggingface: https://huggingface.co/tsunghanwu/SESAME
+huggingface_label: model
 ---
 

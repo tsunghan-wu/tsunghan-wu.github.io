@@ -17,5 +17,7 @@ authors: [
 arxiv: https://arxiv.org/abs/2504.13169
 page: https://reverse-vlm.github.io/
 code: https://github.com/tsunghan-wu/reverse_vlm
+huggingface: https://huggingface.co/collections/tsunghanwu/reverse
+huggingface_label: model/dataset
 ---
 

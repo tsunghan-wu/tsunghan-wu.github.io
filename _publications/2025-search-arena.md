@@ -20,7 +20,9 @@ authors: [
 	Joseph E Gonzalez
 ]
 arxiv: https://arxiv.org/abs/2506.05334
-page: https://huggingface.co/datasets/lmarena-ai/search-arena-24k
+page: https://arena.ai/blog/search-arena
 code: https://github.com/lmarena/search-arena
+huggingface: https://huggingface.co/datasets/lmarena-ai/search-arena-24k
+huggingface_label: dataset
 ---
 

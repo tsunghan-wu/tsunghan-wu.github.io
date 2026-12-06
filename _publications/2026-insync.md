@@ -20,4 +20,6 @@ authors: [
     Trevor Darrell
 ]
 page: https://insync-robotics.github.io/
+huggingface: https://huggingface.co/insync-robotics
+huggingface_label: model/dataset
 ---
